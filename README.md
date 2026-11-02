@@ -231,8 +231,8 @@ Ruptura, excesso e obsolescência, funil de reposição, navegação, layout par
 
 | Sprint | Previsão | Status | Histórico |
 |---|---|---|---|
-| 01 | 02/10/2026 | em andamento | [Ver relatório](relatorio/Relatorio_Projeto_Integrador_CPTM.docx) |
-| 02 | 30/10/2026 | a fazer | [Ver relatório](https://) |
+| 01 | 02/10/2026 | finalizado | [Ver relatório](relatorio/Relatorio_Projeto_Integrador_CPTM.docx) |
+| 02 | 30/10/2026 | em andamento | [Ver relatório]() |
 | 03 | 27/11/2026 | a fazer | [Ver relatório](https://) |
 | Feira de Soluções | 03/12/2026 | a fazer | [Ver relatório](https://) |
 
